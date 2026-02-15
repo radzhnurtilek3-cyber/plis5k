@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Поддержишь меня? 💸</title>
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff00cc, #3333ff);
+    overflow: hidden;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+img {
+    width: 250px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    position: relative;
+    width: 300px;
+    height: 100px;
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    position: absolute;
+    transition: 0.3s;
+}
+
+.yes {
+    background: #00ff99;
+    left: 20px;
+}
+
+.no {
+    background: #ff4444;
+    right: 20px;
+}
+</style>
+</head>
+<body>
+
+<h1>можно денегь чуть чуть пжж:(</h1>
+
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3h6MDEwZTBpMmFjYTNwbDNnOXE4bnJhcjBkYm40MTkzOW5tcnRwcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mrZcf6eYn3bz2/giphy.gif">
+
+<div class="buttons">
+    <button class="yes" onclick="location.href='thanks.html'">Ок щя 😎</button>
+    <button class="no" id="noBtn">Нет, не буду 😈</button>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+
+function moveButton() {
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 50);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+}
+
+noBtn.addEventListener("mouseover", moveButton);
+noBtn.addEventListener("touchstart", moveButton);
+</script>
+
+</body>
+</html>
